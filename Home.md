@@ -1,2 +1,1 @@
-Bienvenido a la wiki
-Aca encontraras how to y cosas varias relacionadas con la documentación del proyecto
+Bienvenido a la Wiki, aquí encontrarás How To y cosas varias relacionadas con la documentación del proyecto.
