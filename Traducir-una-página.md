@@ -11,7 +11,7 @@ Para generar una nueva traducción refiérase a la sección **Alternativas** en 
 
 ![Selección de alternativa English](https://user-images.githubusercontent.com/1175402/107145196-050b0900-690e-11eb-949d-c2590699a83d.png)
 
-En la URL verá que se esta modificando el archivo _contents+en.lr_ en la pagina a traducir. va a notar que la página carga los contenidos de la original
+En la URL verá que se esta modificando el archivo _contents+en.lr_ en la pagina a traducir. Va a notar que la página carga los contenidos de la original
 
 ![Vista de la pagina con los contenidos originales](https://user-images.githubusercontent.com/1175402/107145214-2966e580-690e-11eb-9507-570bcf73c20a.png)
 
@@ -19,7 +19,7 @@ Vaya cambiando los textos en cada bloque flexible (Flow Block) de la página has
 
 ![Vista de la pagina con los contenidos actualizados](https://user-images.githubusercontent.com/1175402/107145461-929b2880-690f-11eb-8166-efd702a159d4.png)
 
-Por favor recuerde guardar los cambios. Al​ **Guardar los cambios​**, se creará un nuevo archivo _contents+en.lr_​ en la respectiva carpeta.
+Por favor recuerde guardar los cambios. Al​ dar click en **Guardar los cambios​**, se creará un nuevo archivo _contents+en.lr_ en la respectiva carpeta.
 
 ![Guardar cambios](https://user-images.githubusercontent.com/1175402/107145519-21a84080-6910-11eb-944e-4e6eebe5245e.png)
 
